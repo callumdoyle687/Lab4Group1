@@ -10,3 +10,5 @@
 1. First step
 2. Second step.
 [Visit github)(https://github.com)]
+## Partner's Contribution
+-Added my name and a new bullet point 
